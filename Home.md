@@ -2,4 +2,4 @@
 
 Project Inception
 
-[User Stories](/User-Stories)
+[User Stories](./User-Stories)
