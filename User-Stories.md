@@ -1,6 +1,6 @@
 ### Unauthenticated Users
 
-[Get Project Ideas](/getIdeas)
+[Get Project Ideas](/Get-Project-Ideas)
 
 [Create a Frugal Fabrications Account](/createAccount)
 
