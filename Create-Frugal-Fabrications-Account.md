@@ -1,0 +1,1 @@
+An unauthenticated user will be able to create a Frugal Fabrications account in order to be given access to functionalities of an authenticated user. 
