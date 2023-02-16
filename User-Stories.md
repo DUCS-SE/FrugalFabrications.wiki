@@ -2,7 +2,7 @@
 
 [Get Project Ideas](./Get-Project-Ideas)
 
-[Create a Frugal Fabrications Account](/createAccount)
+[Create a Frugal Fabrications Account](./Create-Frugal-Fabrications-Account)
 
 [Log into Existing Account](/login)
 
