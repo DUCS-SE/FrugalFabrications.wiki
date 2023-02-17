@@ -14,7 +14,7 @@
 
 [Browse Other User's Projects](./Browse-Other's-Projects)
 
-[Interact with Other User's Projects](./interact)
+[Interact with Other User's Projects](./Interact-with-Other's-Projects)
 
 [Communicate with Contractors for Professional Advice or Sourcing Labor](./Communicate-with-Contractor)
 
