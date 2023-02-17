@@ -10,12 +10,12 @@
 
 ### Authenticated Users
 
-[Post Completed Projects](/post)
+[Post Completed Projects](./post)
 
-[Browse Other User's Projects](/browse)
+[Browse Other User's Projects](./browse)
 
-[Interact with Other User's Projects](/interact)
+[Interact with Other User's Projects](./interact)
 
-[Sell Projects](/sell)
+[Sell Projects](./sell)
 
-[Buy Projects](/buy)
+[Buy Projects](./buy)
