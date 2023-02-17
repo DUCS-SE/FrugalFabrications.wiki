@@ -18,6 +18,6 @@
 
 [Communicate with Contractors for Professional Advice or Sourcing Labor](./Communicate-with-Contractor)
 
-[Sell Projects](./Sell-Porjects)
+[Sell Projects](./Sell-Projects)
 
 [Buy Projects](./Buy-Projects)
