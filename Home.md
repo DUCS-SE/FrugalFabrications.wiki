@@ -2,4 +2,4 @@
 
 ### Project Inception
 
-System requirements are listed under [User Stories](./User-Stories).
+The system requirements are listed under [user stories](./User-Stories).
