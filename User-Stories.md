@@ -12,7 +12,7 @@
 
 [Post Completed Projects](./post)
 
-[Browse Other User's Projects](./browse)
+[Browse Other User's Projects](./Browse-Other's-Projects)
 
 [Interact with Other User's Projects](./interact)
 
