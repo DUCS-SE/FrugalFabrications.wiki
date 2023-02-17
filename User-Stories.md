@@ -20,4 +20,6 @@
 
 [Sell Projects](./Sell-Projects)
 
+[Edit Profile Page](./edit-profile-page)
+
 [Buy Projects](./Buy-Projects)
