@@ -20,4 +20,4 @@
 
 [Sell Projects](./sell)
 
-[Buy Projects](./buy)
+[Buy Projects](./Buy-Projects)
