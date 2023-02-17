@@ -24,6 +24,8 @@
 
 [Buy Projects](./Buy-Projects)
 
+[Become a Certified Contractor](./Become-a-Certified-Contract)
+
 ### Certified Contractor
 
 [Provide Assistance to User's](to do)
