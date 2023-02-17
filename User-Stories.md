@@ -24,7 +24,7 @@
 
 [Buy Projects](./Buy-Projects)
 
-[Become a Certified Contractor](./Become-a-Certified-Contract)
+[Become a Certified Contractor](./Become-a-Certified-Contractor)
 
 ### Certified Contractor
 
