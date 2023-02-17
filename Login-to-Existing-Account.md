@@ -1,1 +1,1 @@
-An unauthorized user can enter a username and password in order to access their account information and the functionalities involved with being an authorized user within the application. 
+An unauthorized user can submit a username and password to be validated. Upon validation the user can access their account information and the functionalities involved with being an authorized user within the application. 
