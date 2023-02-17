@@ -1,1 +1,1 @@
-As a user, I want to have a section of the forum that lets me browse people's profiles or categories of projects that people have completed.
+As an authenticated user, I want to have a section of the forum that lets me browse people's profiles or categories of projects that people have completed.
