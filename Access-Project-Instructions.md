@@ -1,0 +1,1 @@
+An unauthorized user can access instructions for a project they decide to build. These instructions will allow the user, regardless of experience level, to have a step by step process making the creation process accessible. 
