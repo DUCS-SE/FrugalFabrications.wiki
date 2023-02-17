@@ -16,6 +16,8 @@
 
 [Interact with Other User's Projects](./interact)
 
+[Communicate with Contractors for Professional Advice or Sourcing Labor](./contractor)
+
 [Sell Projects](./sell)
 
 [Buy Projects](./buy)
