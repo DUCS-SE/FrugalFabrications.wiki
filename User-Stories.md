@@ -23,3 +23,5 @@
 [Edit Profile Page](./edit-profile-page)
 
 [Buy Projects](./Buy-Projects)
+
+### Certified Contractor
