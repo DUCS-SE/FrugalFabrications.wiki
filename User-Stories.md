@@ -6,7 +6,7 @@
 
 [Log into Existing Account](./Login-to-Existing-Account)
 
-[Access Project Instructions](/accessInstructions)
+[Access Project Instructions](./Access-Project-Instructions)
 
 ### Authenticated Users
 
