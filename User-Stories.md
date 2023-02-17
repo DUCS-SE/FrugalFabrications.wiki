@@ -16,7 +16,7 @@
 
 [Interact with Other User's Projects](./interact)
 
-[Communicate with Contractors for Professional Advice or Sourcing Labor](./contractor)
+[Communicate with Contractors for Professional Advice or Sourcing Labor](./Communicate-with-Contractor)
 
 [Sell Projects](./sell)
 
