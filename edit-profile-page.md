@@ -1,0 +1,1 @@
+As an authenticated user, I want to be able to go to a separate profile page so that I can edit my profile and post the items I have created as if it were a showcase. 
