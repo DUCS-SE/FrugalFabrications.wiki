@@ -1,0 +1,1 @@
+An unauthorized user can enter a username and password in order to access their account information and the functionalities involved with being an authorized user within the application. 
