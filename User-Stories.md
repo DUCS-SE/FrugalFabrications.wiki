@@ -4,7 +4,7 @@
 
 [Create a Frugal Fabrications Account](./Create-Frugal-Fabrications-Account)
 
-[Log into Existing Account](/login)
+[Log into Existing Account](/Login-to-Existing-Account)
 
 [Access Project Instructions](/accessInstructions)
 
