@@ -10,7 +10,7 @@
 
 ### Authenticated Users
 
-[Post Completed Projects](./post)
+[Post Completed Projects](./Post-Completed-Projects)
 
 [Browse Other User's Projects](./Browse-Other's-Projects)
 
