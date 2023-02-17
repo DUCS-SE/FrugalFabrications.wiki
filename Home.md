@@ -4,4 +4,9 @@
 
 The system requirements are listed under [user stories](./User-Stories).
 
-### Business Goals and Risks
+
+### Risks
+
+#### Business Goals and Risks
+
+#### Technical Risks
