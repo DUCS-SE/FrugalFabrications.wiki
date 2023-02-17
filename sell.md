@@ -1,1 +1,1 @@
-As a user, I would like to be able to buy the completed projects of other users on the app so that I can receive the things that people have made if I am interested in them and they're willing to sell them.
+As a user, I would like to be able to sell my completed projects on the app so that I can make money from the things that I create.
