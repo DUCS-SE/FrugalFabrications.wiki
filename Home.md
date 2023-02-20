@@ -1,3 +1,5 @@
+# Frugal Fabrications
+
 ## Project Startup and System Inception
 
 ### Application Problem Solution
