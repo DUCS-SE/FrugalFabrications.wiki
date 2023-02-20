@@ -28,4 +28,4 @@
 
 ### Certified Contractor
 
-[Provide Assistance to User's](to do)
+[Provide Assistance to Users](to do)
