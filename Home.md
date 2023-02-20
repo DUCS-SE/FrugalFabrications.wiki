@@ -8,23 +8,28 @@ description of the problem and how the application provides a solution
 
 ### Requirements Model
 
-The system requirements are listed under [user stories](./User-Stories).
+---> insert table of the list of users (unauthorized users, authorized users, and contractors)
+
+---> insert use case diagram
+
+The system requirements are listed under [user stories](./User-Stories). 
 
 ### Technology Plan
 
-| **Technology**           | **Experience Level** | 
-| ------------------------ |--------------------- |
-| _Mobile App Technologies_|                      |
-| iOS                      |                      |
-| Android                  |                      |
-| _Artificial Intelligence_|                      |
-|                          |                      | 
-| _Application and Web Development_ |             |
-|                          |                      |
-| _Database Development_   |                      |
-| SQL                      |                      |
-
-
+| **Technology**           | **Experience Rating** 
+| ----------------------------- |---------------------------
+| _Mobile App Technologies_|                       
+| `iOS`                      |                       
+| `Android`                  |                       
+| _Artificial Intelligence_|                       
+| `                         |                        
+| _Application and Web Development_ |              
+| `Java`|
+| `HTML`|
+| `Javascript`|                      
+| _Database Development_   |                       
+| `SQL`                      |                       
+| 
 
 
 
