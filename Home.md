@@ -31,7 +31,9 @@ The system requirements are listed under [user stories](./User-Stories).
 | `SQL`                      |                       
 | 
 
+### Business Goals
 
+--> need at least three for class on Wednesday 
 
 ### Project Risks
 
