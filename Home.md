@@ -8,11 +8,9 @@ description of the problem and how the application provides a solution
 
 ### Requirements Model
 
----> insert table of the list of users (unauthorized users, authorized users, and contractors)
-
----> insert use case diagram
-
 The system requirements are listed under [user stories](./User-Stories). 
+
+
 
 ### Technology Plan
 
