@@ -1,1 +1,0 @@
-As an authenticated user, I would like to be able to post my completed projects so that others can see what I've accomplished.
