@@ -1,1 +1,0 @@
-As an authenticated user, I would like to be able to contact contractors and discuss ways to complete a project or source them for labor so that I can have a better understanding of how to complete a project or have someone complete the project for me.
