@@ -21,8 +21,10 @@ The system requirements are listed under [user stories](./User-Stories).
 | _Mobile App Technologies_|                       
 | `iOS`                      |                       
 | `Android`                  |                       
-| _Artificial Intelligence_|                       
-| `                         |                        
+| _Project Searching Tool_ |                       
+| `Machine Learning Techniques` |   
+| `Artificial Intelligence Tools`|
+| `                     
 | _Application and Web Development_ |              
 | `Java`|
 | `HTML`|
