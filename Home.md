@@ -37,9 +37,9 @@ The system requirement descriptions are listed under the user stories section un
 ### Business Goals
 
 1. Create a market for the tool used to provide project ideas. 
-2. Take a portion of the transaction of projects being bought and sold between users on the application. 
+2. Profit on a portion from the transaction of projects being bought and sold between users on the application. 
 3. Expand user base by providing a motivating and interactive social media outlet to increase market share. 
-4. Provide advertisement opportunities for companies who sell the tools needed to make certain projects. 
+4. Provide advertisement opportunities for companies who sell the tools or extra materials needed to make certain projects. 
 
 ### Project Risks
 
