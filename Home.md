@@ -36,8 +36,6 @@ The system requirements are listed under [user stories](./User-Stories).
 2. Provide users with a market to buy projects and sell their own projects.
 3. Create a social media forum to motivate users to create a project from their junk. 
 
---> need at least three for class on Wednesday 
-
 ### Project Risks
 
 table of project risks
