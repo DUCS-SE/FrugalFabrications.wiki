@@ -30,7 +30,8 @@ The system requirements are listed under [user stories](./User-Stories).
 | `HTML`|
 | `Javascript`|                      
 | _Database Development_   |                       
-| `SQL`                      |                       
+| `SQL` |
+                       
 
 
 ### Business Goals
