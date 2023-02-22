@@ -1,1 +1,0 @@
-An unauthenticated user will be able to input a list of their materials so then the AI can output project ideas that require the given list of materials. 
