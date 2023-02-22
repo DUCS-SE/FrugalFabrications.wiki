@@ -1,1 +1,0 @@
-As an authenticated user, I would like to be able to interact with other users' posts so that I can like and save the posts that I enjoy or possibly want to create myself in the future.
