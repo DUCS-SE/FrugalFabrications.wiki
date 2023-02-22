@@ -1,1 +1,0 @@
-As an authenticated user, I would like to be able to sell my completed projects on the app so that I can make money from the things that I create.
