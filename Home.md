@@ -8,6 +8,8 @@ description of the problem and how the application provides a solution
 
 ### Requirements Model
 
+![use-case-diagram](https://user-images.githubusercontent.com/78004598/220691112-08d24bb5-a676-452e-b069-c16863d58f61.png)
+
 The system requirements are listed under [user stories](./User-Stories). 
 
 
@@ -29,6 +31,7 @@ The system requirements are listed under [user stories](./User-Stories).
 | `Javascript`|                      
 | _Database Development_   |                       
 | `SQL`                      |                       
+
 
 ### Business Goals
 
