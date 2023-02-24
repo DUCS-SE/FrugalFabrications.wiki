@@ -18,24 +18,24 @@ The system requirement descriptions are listed under the user stories section un
 
 | **Technology**           | **Experience Rating** 
 | ------------------------ |-----------------------
-| _Mobile App Technologies_|                       
-| `iOS`                      |                       
-| `Android`                  |                       
+| _Mobile App Technologies_|           
+| `iOS`                      | 1, 2                  
+| `Android`                  | 1, 2                 
 | _Project Searching Tool_ |                       
-| `Machine Learning Techniques` |   
-| `Artificial Intelligence Tools`|
+| `Machine Learning Techniques` | 2, 3
+| `Artificial Intelligence Tools`| 1, 1
 | _Application and Web Development_ |              
-| `Java`|
-| `HTML`|
-| `Javascript`|
-| `JQuery Mobile`|
-| `Bootstrap Framework` |                      
+| `Java`| 2, 2
+| `HTML`| 3, 3
+| `Javascript`| 3, 3
+| `JQuery Mobile`| 1, 1
+| `Bootstrap Framework` | 3, 3                      
 | _Database Development_   |                       
-| `SQL` |
-| `MongoDB`| 
+| `SQL` | 3, 3
+| `MongoDB`| 3, 3 
 | _Web Server Scripting_ |
-| `PHP` |
-| `Microsoft ASP .NET` |
+| `PHP` | 1, 2 
+| `Microsoft ASP .NET` | 1, 1
                        
 
 
