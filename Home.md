@@ -50,7 +50,7 @@ The system requirement descriptions are listed under the user stories section un
 |Profit on a portion from the transaction of projects being bought and sold between users on the application.|
 |Expand the user base by providing a motivating and interactive social media outlet to increase market share.|
 |Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|
-|Make the application as user-friendly as possible to expand the number of users |
+|Make the application as user-friendly as possible to expand the number of users | The app being oversimplified or not simple enough could miss a large amount of potential users
 
 ### Security Goals
 
