@@ -52,7 +52,8 @@ The system requirement descriptions are listed under the user stories section un
 1. User credentials are secured and completely private. The information will not be shared with any other company or third party.
 2. Financial information is secured as well as safe from theft.
 3. Camera usage will remain private.
-4. User preferences (favorite items, searches, saved crafts) are only stored for the application's performance.
+4. User preferences (favorite items, searches, saved crafts) are stored only to improve accuracy.
+5. App data will be encrypted while being transferred in any way.
 
 
 
