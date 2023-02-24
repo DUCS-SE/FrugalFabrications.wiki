@@ -34,7 +34,7 @@ The system requirement descriptions are listed under the user stories section un
 | `SQL` | 3, 3, 2, 3
 | `MongoDB`| 3, 3, 3, 2
 | _Web Server Scripting_ |
-| `PHP` | 1, 2 , 1, 1
+| `PHP` | 1, 2, 1, 1
 | `Microsoft ASP .NET` | 1, 1, 1, 1
                        
 
@@ -43,7 +43,7 @@ The system requirement descriptions are listed under the user stories section un
 
 1. Create a market for the tool used to provide project ideas. 
 2. Profit on a portion from the transaction of projects being bought and sold between users on the application. 
-3. Expand user base by providing a motivating and interactive social media outlet to increase market share. 
+3. Expand the user base by providing a motivating and interactive social media outlet to increase market share. 
 4. Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.
 5. Make the application as user-friendly as possible to expand the number of users 
 
@@ -66,7 +66,7 @@ table of business goals and risks
 |Goal|Risk
 |----------|----------
 |Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)
-|Make a payment method for people to purchase other people's creations|Interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.
+|Make a payment method for people to purchase other people's creations on our platform|Interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.
 
 #### Technical Risks
 
