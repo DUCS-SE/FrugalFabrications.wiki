@@ -66,7 +66,7 @@ table of business goals and risks
 |Goal|Risk
 |----------|----------
 |Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)
-2. Interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.
+|Make a payment method for people to purchase other people's creations|Interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.
 
 #### Technical Risks
 
