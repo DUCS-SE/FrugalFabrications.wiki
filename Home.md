@@ -46,6 +46,12 @@ The system requirement descriptions are listed under the user stories section un
 3. Expand user base by providing a motivating and interactive social media outlet to increase market share. 
 4. Provide advertisement opportunities for companies who sell the tools or extra materials needed to make certain projects. 
 
+### Security Goals
+
+1. User credentials are secured and completely private. The information will not be shared to any other company or third party.
+2. Financial information is secured as well as safe from theft.
+3. Camera usage will remain private.
+
 ### Project Risks
 
 table of project risks
