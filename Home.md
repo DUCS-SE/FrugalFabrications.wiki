@@ -44,13 +44,17 @@ The system requirement descriptions are listed under the user stories section un
 1. Create a market for the tool used to provide project ideas. 
 2. Profit on a portion from the transaction of projects being bought and sold between users on the application. 
 3. Expand user base by providing a motivating and interactive social media outlet to increase market share. 
-4. Provide advertisement opportunities for companies who sell the tools or extra materials needed to make certain projects. 
+4. Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.
+5. Make the application as user-friendly as possible to expand the number of users 
 
 ### Security Goals
 
-1. User credentials are secured and completely private. The information will not be shared to any other company or third party.
+1. User credentials are secured and completely private. The information will not be shared with any other company or third party.
 2. Financial information is secured as well as safe from theft.
 3. Camera usage will remain private.
+4. User preferences (favorite items, searches, saved crafts) are only stored for the application's performance.
+
+
 
 ### Project Risks
 
@@ -59,6 +63,8 @@ table of project risks
 #### Business Goals and Risks
 
 table of business goals and risks
+1. Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)
+2. Interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.
 
 #### Technical Risks
 
