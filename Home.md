@@ -17,20 +17,25 @@ The system requirement descriptions are listed under the user stories section un
 ### Technology Plan
 
 | **Technology**           | **Experience Rating** 
-| ----------------------------- |---------------------------
+| ------------------------ |-----------------------
 | _Mobile App Technologies_|                       
 | `iOS`                      |                       
 | `Android`                  |                       
 | _Project Searching Tool_ |                       
 | `Machine Learning Techniques` |   
 | `Artificial Intelligence Tools`|
-| `                     
 | _Application and Web Development_ |              
 | `Java`|
 | `HTML`|
-| `Javascript`|                      
+| `Javascript`|
+| `JQuery Mobile`|
+| `Bootstrap Framework` |                      
 | _Database Development_   |                       
 | `SQL` |
+| `MongoDB`| 
+| _Web Server Scripting_ |
+| `PHP` |
+| `Microsoft ASP .NET` |
                        
 
 
