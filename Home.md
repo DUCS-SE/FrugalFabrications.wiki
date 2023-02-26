@@ -41,7 +41,7 @@ The system requirement descriptions are listed under the user stories section un
                        
 
 
-### Business Goals
+### Business Goals and Risks
 
 |Goal|Risk
 |----------|----------
@@ -62,12 +62,18 @@ The system requirement descriptions are listed under the user stories section un
 4. User preferences (favorite items, searches, saved crafts) are stored only to improve accuracy.
 5. App data will be encrypted while being transferred in any way.
 
-
-
 ### Project Risks
 
 table of project risks
 
+|Project Risk
+|----------
+||
+
 #### Technical Risks
 
 table of technical risks
+
+|Technical Risk
+|----------
+||
