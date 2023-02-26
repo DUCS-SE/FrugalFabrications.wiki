@@ -6,6 +6,8 @@
 
 description of the problem and how the application provides a solution
 
+Frugal Fabrications helps you by taking the materials that you have lying around and turning them into something that you can use or sell. This way, you no longer have to worry about things that you don't want just piling up around you.
+
 ### Requirements Model
 
 ![use-case-diagram](https://user-images.githubusercontent.com/78004598/220691112-08d24bb5-a676-452e-b069-c16863d58f61.png)
@@ -50,7 +52,7 @@ The system requirement descriptions are listed under the user stories section un
 |Profit on a portion from the transaction of projects being bought and sold between users on the application.|
 |Expand the user base by providing a motivating and interactive social media outlet to increase market share.|
 |Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|
-|Make the application as user-friendly as possible to expand the number of users | The app being oversimplified or not simple enough could miss a large amount of potential users
+|Make the application as user-friendly as possible to expand the number of users | The app being oversimplified or not simple enough could miss a large number of potential users
 
 ### Security Goals
 
