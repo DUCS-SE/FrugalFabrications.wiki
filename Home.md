@@ -4,8 +4,6 @@
 
 ### Application Problem Solution
 
-description of the problem and how the application provides a solution
-
 Frugal Fabrications helps you by taking the materials that you have lying around and turning them into something that you can use or sell. This way, you no longer have to worry about things that you don't want just piling up around you.
 
 ### Requirements Model
