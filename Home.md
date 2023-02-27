@@ -20,7 +20,7 @@ The system requirement descriptions are listed under the user stories section un
 
 | **Technology**           | **Experience Rating** 
 | ------------------------ |-----------------------
-| _Mobile App Technologies_|           
+| _Mobile App Technologies_ |         
 | `iOS`                      | Tutorial              
 | `Android`                  | Tutorial                 
 | _Project Searching Tool_ |                       
