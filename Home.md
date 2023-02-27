@@ -21,23 +21,23 @@ The system requirement descriptions are listed under the user stories section un
 | **Technology**           | **Experience Rating** 
 | ------------------------ |-----------------------
 | _Mobile App Technologies_|           
-| `iOS`                      | 1, 2, 2, 2              
-| `Android`                  | 1, 2, 2, 1                 
+| `iOS`                      | Tutorial              
+| `Android`                  | Tutorial                 
 | _Project Searching Tool_ |                       
-| `Machine Learning Techniques` | 2, 3, 1, 2
-| `Artificial Intelligence Tools`| 1, 1, 2, 1
+| `Machine Learning Techniques` | Tutorial
+| `Artificial Intelligence Tools`| None
 | _Application and Web Development_ |              
-| `Java`| 2, 2, 2, 2
-| `HTML`| 3, 3, 3, 3
-| `Javascript`| 3, 3, 3
-| `JQuery Mobile`| 1, 1, 2, 1
-| `Bootstrap Framework` | 3, 3, 3, 3                      
+| `Java`| Tutorial
+| `HTML`| Small Scale
+| `Javascript`| Small Scale
+| `JQuery Mobile`| None
+| `Bootstrap Framework` | Small Scale                      
 | _Database Development_   |                       
-| `SQL` | 3, 3, 2, 3
-| `MongoDB`| 3, 3, 3, 2
+| `SQL` | Small Scale
+| `MongoDB`| Small Scale
 | _Web Server Scripting_ |
-| `PHP` | 1, 2, 1, 1
-| `Microsoft ASP .NET` | 1, 1, 1, 1
+| `PHP` | Tutorial
+| `Microsoft ASP .NET` | None
                        
 
 
