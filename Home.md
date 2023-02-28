@@ -35,13 +35,11 @@ The system requirement descriptions are listed under the user stories section un
 | `MongoDB`| Small Scale
 | _Web Server Scripting_ |
 | `PHP` | Tutorial
-| `Microsoft ASP .NET` | None
-                       
+| `Microsoft ASP .NET` | None                 
 
+### Business Goals
 
-### Business Goals and Risks
-
-|Goal|Risk
+Goal|Risk
 |----------|----------
 |Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)
 |Create a market for the tool used to provide project ideas.|
@@ -51,6 +49,10 @@ The system requirement descriptions are listed under the user stories section un
 |Maximize the number of users and sales on the platform|Some users will use the platform for nefarious reasons or try to deliberately exploit bugs or defects
 |Expand the user base by providing a motivating and interactive social media outlet to increase market share.
 |Make the application as user-friendly as possible to expand the number of users | The app being oversimplified or not simple enough could miss a large number of potential users
+
+### Business Risks
+
+
 
 ### Security Goals
 
