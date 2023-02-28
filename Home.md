@@ -52,14 +52,14 @@ The system requirement descriptions are listed under the user stories section un
 
 ### Business Risks
 
-Risk|Likelihood|Severity|Impact| ID 
+Risk|Likelihood|Severity|Impact|ID
 --------|-|-|-|----------
-Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)|M|H|H|BR-1
-The app being oversimplified or not simple enough could miss a large number of potential users|L|L|L|BR-2
-Some users will use the platform for nefarious reasons or try to deliberately exploit bugs or defects|L|M|M|BR-3
-The interface of payment has to seem easy and intuitive so that the user is less likely to change their mind when buying.|L|M|L|BR-4
-Lack of verified contractors leads to lack of input on help pages|M|L|L|BR-5
-People injuring themselves while following our instructions|M|L|L|BR-6
+Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)|M|H|H|BR_1
+The app being oversimplified or not simple enough could miss a large number of potential users|L|L|L|BR_2
+Some users will use the platform for nefarious reasons or try to deliberately exploit bugs or defects|L|M|M|BR_3
+The payment interface has to seem easy and intuitive so that the user is less likely to change their mind when buying.|L|M|L|BR_4
+Lack of verified contractors leads to lack of input on help pages|M|L|L|BR_5
+People injuring themselves while following our instructions|M|L|L|BR_6
 ### Security Goals
 
 1. User credentials are secured and completely private. The information will not be shared with any other company or third party.
