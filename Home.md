@@ -41,9 +41,9 @@ The system requirement descriptions are listed under the user stories section un
 
 |Goal|ID|
 |----------|----------|
-|Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|BG-1|
-|Create a market for the tool used to provide project ideas.|BG-2|
-|Profit on a portion from the transaction of projects being bought and sold between users on the application.|BG-3|
+|Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|BG_1|
+|Create a market for the tool used to provide project ideas.|BG_2|
+|Profit on a portion from the transaction of projects being bought and sold between users on the application.|BG_3|
 |Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|BG-4|
 |Make a payment method for people to purchase other people's creations on our platform.|BG-5|
 |Maximize the number of users and sales on the platform.|BG-6|
