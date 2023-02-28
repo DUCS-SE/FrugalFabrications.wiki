@@ -60,6 +60,17 @@ Some users will use the platform for nefarious reasons or try to deliberately ex
 The payment interface has to seem easy and intuitive so that the user is less likely to change their mind when buying.|L|M|L|BR_4
 Lack of verified contractors leads to lack of input on help pages|M|L|L|BR_5
 People injuring themselves while following our instructions|M|L|L|BR_6
+
+### Technical Risks
+
+Risk|Likelihood|ID
+------|-|-|
+Low experience developing mobile applications|H|TR_1
+Developing a method for creating an efficient and effective searching tool|VH|TR_2
+Limited time for developers due to class schedule|M|TR_3
+Required testing for iOS and Android versions of the application|H|TR_4
+Maintaining and securing the server|M|TR_5
+
 ### Security Goals
 
 1. User credentials are secured and completely private. The information will not be shared with any other company or third party.
@@ -68,13 +79,7 @@ People injuring themselves while following our instructions|M|L|L|BR_6
 4. User preferences (favorite items, searches, saved crafts) are stored only to improve accuracy.
 5. App data will be encrypted while being transferred in any way.
 
-### Project Risks
 
-table of project risks
-
-|Project Risk
-|----------
-||
 
 #### Technical Risks
 
