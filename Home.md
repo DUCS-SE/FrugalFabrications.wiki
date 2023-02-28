@@ -39,16 +39,16 @@ The system requirement descriptions are listed under the user stories section un
 
 ### Business Goals
 
-|Goal
-|----------
-|Provide a forum that a user can use to share and sell their creations and view and buy other people's creations
-|Create a market for the tool used to provide project ideas.
-|Profit on a portion from the transaction of projects being bought and sold between users on the application.
-|Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.
-|Make a payment method for people to purchase other people's creations on our platform
-|Maximize the number of users and sales on the platform
-|Expand the user base by providing a motivating and interactive social media outlet to increase market share.
-|Make the application as user-friendly as possible to expand the number of users 
+|Goal|ID|
+|----------|----------|
+|Provide a forum that a user can use to share and sell their creations and view and buy other people's creations|BG-1|
+|Create a market for the tool used to provide project ideas.|BG-2|
+|Profit on a portion from the transaction of projects being bought and sold between users on the application.|BG-3|
+|Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|BG-4|
+|Make a payment method for people to purchase other people's creations on our platform.|BG-5|
+|Maximize the number of users and sales on the platform.|BG-6|
+|Expand the user base by providing a motivating and interactive social media outlet to increase market share.|BG-7|
+|Make the application as user-friendly as possible to expand the number of users.|BG-8|
 
 ### Business Risks
 
