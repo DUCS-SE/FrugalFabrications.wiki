@@ -41,11 +41,11 @@ The system requirement descriptions are listed under the user stories section un
 
 |Goal|ID|
 |----------|----------|
-|Create a market for the tool used to provide project ideas.|BG_2|
-|Profit on a portion from the transaction of projects being bought and sold between users on the application.|BG_3|
-|Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|BG_4|
-|Expand the user base by providing a motivating and interactive social media outlet to increase market share.|BG_7|
-|Make the application as user-friendly as possible to expand the number of users.|BG_8|
+|Create a market for the tool used to provide project ideas.|BG_1|
+|Profit on a portion from the transaction of projects being bought and sold between users on the application.|BG_2|
+|Provide advertisement opportunities for companies that sell the tools or extra materials needed to make certain projects.|BG_3|
+|Expand the user base by providing a motivating and interactive social media outlet to increase market share.|BG_4|
+|Make the application as user-friendly as possible to expand the number of users.|BG_5|
 
 ### Business Risks
 
