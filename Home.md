@@ -52,7 +52,7 @@ The system requirement descriptions are listed under the user stories section un
 
 ### Business Risks
 
-Risk|Likelihood|Severity|Impact|ID
+Risk|Likelihood|Severity|Impact| ID 
 ----------|-|-|-|----------
 Application has to grow enough until the user can find enough users around him ready to interact with him (selling, buying, commenting, posting)|M|H|H|BR-1
 The app being oversimplified or not simple enough could miss a large number of potential users|L|L|L|BR-2
