@@ -69,9 +69,9 @@ Maintaining and securing the server|M|TR_5
 
 ### Risk Analysis
 
-Business Goal|Business Risk|ID|Technical Risk
------|-----|-----|-----
-|||
+Business Goal|ID|Business Risk|ID|Technical Risk
+-----|-----|-----|-----|-----
+||||
 
 ### Security Goals
 
