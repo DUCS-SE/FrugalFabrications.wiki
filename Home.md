@@ -67,6 +67,12 @@ Limited time for developers due to class schedule|M|TR_3
 Required testing for iOS and Android versions of the application|H|TR_4
 Maintaining and securing the server|M|TR_5
 
+### Risk Analysis
+
+Business Goal|Business Risk|ID|Technical Risk
+-----|-----|-----|-----
+|||
+
 ### Security Goals
 
 1. User credentials are secured and completely private. The information will not be shared with any other company or third party.
