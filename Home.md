@@ -73,7 +73,7 @@ Business Goal|ID|Business Risk|ID|Technical Risk
 -----|-----|-----|-----|-----
 a|BG_1|a|a|a
 a|BG_2|a|a|a
-a|BG_3|a|a|a
+The third business goal that has been established is providing advertisement opportunities for companies that sell tools or extra materials for projects.|BG_3|a|a|a
 a|BG_4|a|a|a
 
 ### Security Goals
