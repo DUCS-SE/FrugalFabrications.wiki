@@ -73,7 +73,7 @@ Business Goal|ID|Business Risk|ID|Technical Risk
 -----|-----|-----|-----|-----
 a|BG_1|a|a|a
 a|BG_2|a|a|a
-The third business goal that has been established is providing advertisement opportunities for companies that sell tools or extra materials for projects.|BG_3|a|a|a
+The third business goal that has been established is providing advertisement opportunities for companies that sell tools or extra materials for projects.|BG_3|The risks associated with this goal is that the application would need to have a large enough audience interacting on an almost daily amount. This could be ranging from buying and selling products to posting about them. If there isn't a large audience then it would be almost impossible for advertisement to be impactful. Also, the application could be too complicated or too simple for users that could lead to a decrease in the user base. This also would make it difficult for advertisement to have a positive impact on the application.|BR_1 BR_2|a
 a|BG_4|a|a|a
 
 ### Security Goals
