@@ -71,7 +71,10 @@ Maintaining and securing the server|M|TR_5
 
 Business Goal|ID|Business Risk|ID|Technical Risk
 -----|-----|-----|-----|-----
-||||
+BG_1|a|a|a|a
+BG_2|a|a|a|a
+BG_3|a|a|a|a
+BG_4|a|a|a|a
 
 ### Security Goals
 
