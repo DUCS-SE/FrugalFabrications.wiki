@@ -3,7 +3,7 @@
 Users will be able to input a list of on-hand materials.
 
 ## Scrum Score
-Score: 
+Score: __
 Explanation: 
 - Risk Analysis: Low risk sprint but first step in developing the baseline functionality of the application 
 - Minimal Viable Product: This sprint will provide the graphical interface used to input materials which will later be used to generate project ideas. 
