@@ -4,7 +4,7 @@
 Users will be able to input a list of materials via a user interface.
 
 ### Scrum Score
-Score: __ 
+Score: 21 
 
 Explanation: 
 - Risk Analysis: Low risk sprint but first step in developing the main functionality of the application
