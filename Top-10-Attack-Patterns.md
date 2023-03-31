@@ -12,6 +12,11 @@ Ref: https://owasp.org/Top10/A01_2021-Broken_Access_Control/
 
 Certain data needs protection to be stored and when being sent to different parts of the application. When sensitive information is not protected as its being used within the application, the information can be intercepted which violates privacy laws and regulations. 
 
+***
+**Identification and Authentication failures**
+
+***
+**Software and Data Integrity Failures**
 Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 ***
 **Injection**
