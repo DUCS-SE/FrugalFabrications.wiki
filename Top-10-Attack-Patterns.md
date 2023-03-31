@@ -17,6 +17,8 @@ Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 ***
 **Identification and Authentication failures**
 
+Properly identifying users and giving them their specific permissions can not only let users have a wider range of customization but also prevents nefarious users from causing problems on the app. If a user is identified improperly they could be given tools that might cause major issues if used improperly.
+
 Ref:https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/
 ***
 
