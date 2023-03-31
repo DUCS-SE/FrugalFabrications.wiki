@@ -18,7 +18,6 @@ Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 **Identification and Authentication failures**
 ***
 
-***
 **Software and Data Integrity Failures**
 ***
 
