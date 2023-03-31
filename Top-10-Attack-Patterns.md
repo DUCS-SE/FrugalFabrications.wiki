@@ -19,7 +19,6 @@ Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 ***
 
 **Software and Data Integrity Failures**
-***
 
 ***
 **Injection**
