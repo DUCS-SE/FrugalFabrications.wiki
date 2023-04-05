@@ -98,20 +98,20 @@ PRODuctivity: High = 25
 
 Screen|Complexity|Obj Points|Notes
 -----|-|-|-----
-Browse Project Ideas|Medium|2| Screen will be composed of projects' thumbnails with a small description and user will be able to scroll vertically
-Create a Frugal Fabrications Account|Simple|1|
-Log into Existing Account|Simple|1|
-Access Project Instructions|Medium|2|
-Post Completed Projects|Simple|1|
-Browse Other User's Projects|Simple|1|
-Interact with Other User's Projects|Simple|1|
-Communicate with Contractors for Advice/Sourcing|Simple|1|
-Sell Projects|Difficult|3|
-Edit Profile Page|Simple|1|
-Buy Projects|Difficult|3|
+Browse Project Ideas|Medium|2| 
+Create a Frugal Fabrications Account|Simple|1| Simple area to create an account
+Log into Existing Account|Simple|1| Simple area to log in to account
+Access Project Instructions|Medium|2| 
+Post Completed Projects|Simple|1| Multiples components: one to upload pictures, one to title the project, one to give the instructions, one to post a description, and another one to rate the difficulty.
+Browse Other User's Projects|Simple|1| Screen will be composed of projects' thumbnails with a small description and user will be able to scroll vertically
+Interact with Other User's Projects|Simple|1| The page will let the user click on three buttons located at the bottom of the thumbnails: one to comment, one to add a like and one to share. 
+Communicate with Contractors for Advice/Sourcing|Simple|1| The page will always have an area dedicated to start a chat with a Contractor
+Sell Projects|Difficult|3| Built-in module (Paypal)
+Edit Profile Page|Simple|1| Simple page to edit a profile, will update it once the user saves it
+Buy Projects|Difficult|3| Built-in module (Paypal)
 Become a Certified Contractor|Simple|1|
-Provide Assistance to Users|Simple|1|
-Edit\Delete Completed Projects|Simple|1|
+Provide Assistance to Users|Simple|1| Use of a chat built-in
+Edit\Delete Completed Projects|Simple|1| Simple option to edit/Delete 
 Edit a User's Profile|Simple|1|
 Monitor the Interaction with Others|Simple|1|
 
