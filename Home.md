@@ -115,6 +115,10 @@ Edit\Delete Completed Projects|Simple|1|
 Edit a User's Profile|Simple|1|
 Monitor the Interaction with Others|Simple|1|
 
+22 Object Points from the Screens (No Reports)
+60 Object Points from the 3GL
+82 Overall Object Points
+
 PM = (82*(1-0/100))/25
 PM = 3.28
 
