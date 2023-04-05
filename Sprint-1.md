@@ -3,7 +3,8 @@
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
 
-![Screenshot from 2023-04-05 13-30-59](https://user-images.githubusercontent.com/78004598/230172704-02a1ea77-caa4-4757-bf9a-a48d0a7a204c.png)
+![Screenshot from 2023-04-05 13-30-59](https://user-images.githubusercontent.com/78004598/230172851-79b95c59-bbf6-4295-b5bf-bd08e2d1b122.png)
+
 
 **Nonfunctional**|**Associated Use Case**
 -----|-----
