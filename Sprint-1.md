@@ -3,7 +3,7 @@
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
 
-![Sprint1-use-case](https://user-images.githubusercontent.com/78004598/230167978-e2f6b61c-0eb6-48f2-a83e-761194f57452.png)
+![Sprint1-use-case](https://user-images.githubusercontent.com/78004598/230167978-e2f6b61c-0eb6-48f2-a83e-761194f57452.png =450x450)
 
 ### Scrum Score
 Score: 21 
