@@ -115,7 +115,7 @@ Edit\Delete Completed Projects|Simple|1|
 Edit a User's Profile|Simple|1|
 Monitor the Interaction with Others|Simple|1|
 
-22 Object Points from the Screens (No Reports)
+22 Object Points from the Screens (No Reports)<br>
 60 Object Points from the 3GL
 82 Overall Object Points
 
