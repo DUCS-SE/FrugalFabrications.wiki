@@ -123,4 +123,7 @@ PM = (82*(1-0/100))/25<br>
 PM = 3.28<br>
 
 
+### Initial Project Architecture
+
+![initial-arch-diagram](https://user-images.githubusercontent.com/78004598/229991930-767d9a36-6016-46d2-97f3-112d20ea4185.png)
 
