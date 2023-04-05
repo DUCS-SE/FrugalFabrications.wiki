@@ -98,6 +98,22 @@ PRODuctivity: High = 25
 
 Screen|Complexity|Obj Points|Notes
 -----|-|-|-----
+Browse Project Ideas|
+Create a Frugal Fabrications Account|
+Log into Existing Account|
+Access Project Instructions|
+Post Completed Projects|
+Browse Other User's Projects|
+Interact with Other User's Projects|
+Communicate with Contractors for Advice/Sourcing|
+Sell Projects|
+Edit Profile Page|
+Buy Projects|
+Become a Certified Contractor|
+Provide Assistance to Users|
+Edit\Delete Completed Projects|
+Edit a User's Profile|
+Monitor the Interaction with Others|
 
 
 
