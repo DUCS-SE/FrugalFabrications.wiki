@@ -84,5 +84,20 @@ a|BG_4|a|BR_1 BR_3 BR_4 BR_5 BR_6|a|TR_2 TR_3 TR_4 TR_5
 4. User preferences (favorite items, searches, saved crafts) are stored only to improve accuracy.
 5. App data will be encrypted while being transferred in any way.
 
+###Effort Estimate
+
+3GL Components:
+1. UI for users logging in and signing up.
+2. UI for the material list.
+3. UI for making a post.
+4. UI for browsing other user posts.
+5. A function to write to the AI.
+6. A function to handle the response from the AI.
+
+PRODuctivity: High = 25
+
+Screen|Complexity|Obj Points|Notes
+-----|-|-|-----
+
 
 
