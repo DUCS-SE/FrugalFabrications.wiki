@@ -3,12 +3,12 @@
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
 
+![Screenshot from 2023-04-05 13-30-59](https://user-images.githubusercontent.com/78004598/230172704-02a1ea77-caa4-4757-bf9a-a48d0a7a204c.png)
+
 **Nonfunctional**|**Associated Use Case**
 -----|-----
 The User interface will be responsive and easy to use for Frugal Fabrications users.| All associated with the user
 The App will be functional across IOS & Android| All associated with user
-
-![Screenshot from 2023-04-05 13-16-29](https://user-images.githubusercontent.com/78004598/230168802-bbed38e9-f33f-4042-80ee-bd245646512a.png)
 
 ### Scrum Score
 Score: 21 
