@@ -84,7 +84,7 @@ a|BG_4|a|BR_1 BR_3 BR_4 BR_5 BR_6|a|TR_2 TR_3 TR_4 TR_5
 4. User preferences (favorite items, searches, saved crafts) are stored only to improve accuracy.
 5. App data will be encrypted while being transferred in any way.
 
-###Effort Estimate
+### Effort Estimate
 
 3GL Components:
 1. UI for users logging in and signing up.
