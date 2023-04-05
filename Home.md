@@ -98,7 +98,7 @@ PRODuctivity: High = 25
 
 Screen|Complexity|Obj Points|Notes
 -----|-|-|-----
-Browse Project Ideas|Medium|2|
+Browse Project Ideas|Medium|2| Screen will be composed of projects' thumbnails with a small description and user will be able to scroll vertically
 Create a Frugal Fabrications Account|Simple|1|
 Log into Existing Account|Simple|1|
 Access Project Instructions|Medium|2|
