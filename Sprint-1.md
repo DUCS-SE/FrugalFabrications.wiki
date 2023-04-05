@@ -3,6 +3,10 @@
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
 
+**Nonfunctional**|**Associated Use Case**
+-----|-----
+The User interface will be responsive and easy to use for Frugal Fabrications users.| All associated with the user
+
 ![Screenshot from 2023-04-05 13-16-29](https://user-images.githubusercontent.com/78004598/230168802-bbed38e9-f33f-4042-80ee-bd245646512a.png)
 
 ### Scrum Score
