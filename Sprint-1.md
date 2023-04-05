@@ -1,9 +1,18 @@
 # Sprint 1 
 ## Sprint Inception
+
+### Technical Risks 
+
+**ID**|**Risk**|**Business Goals**
+-----|-----|-----
+Technical Risk 1| Low experience developing mobile applications | Medium
+Technical RIsk 4| Required testing for iOS and Android versions of the application | Low
+
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
 
 ![Screenshot from 2023-04-05 13-30-59](https://user-images.githubusercontent.com/78004598/230172851-79b95c59-bbf6-4295-b5bf-bd08e2d1b122.png)
+
 
 
 **Nonfunctional**|**Associated Use Case**
@@ -27,3 +36,5 @@ Explanation:
 ## Sprint Elaboration
 
 
+
+***
