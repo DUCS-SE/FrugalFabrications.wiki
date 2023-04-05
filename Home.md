@@ -115,5 +115,8 @@ Edit\Delete Completed Projects|Simple|1|
 Edit a User's Profile|Simple|1|
 Monitor the Interaction with Others|Simple|1|
 
+PM = (82*(1-0/100))/25
+PM = 3.28
+
 
 
