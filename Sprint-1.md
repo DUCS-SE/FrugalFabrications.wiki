@@ -32,7 +32,12 @@ Explanation:
 **ID**|**Risk**|**Business Goals**
 -----|-----|-----
 Technical Risk 1| Low experience developing mobile applications | Medium
-Technical RIsk 4| Required testing for iOS and Android versions of the application | Low
+Technical Risk 4| Required testing for iOS and Android versions of the application | Low
+
+## Sprint 1 Architecture
+
+![sprint1](https://user-images.githubusercontent.com/78034122/230964146-9dd4c9d5-9b33-464c-9086-06ae64fb8de0.png)
+
 
 ## Sprint Elaboration
 
