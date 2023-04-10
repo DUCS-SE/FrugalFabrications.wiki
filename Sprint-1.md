@@ -61,9 +61,9 @@ elaboration architecture
 
 ***
 
-## Spring Acceptance Plan
+### Sprint Acceptance Plan
 
-### Functionality Tested
+**Functionality Tested**
 
 _list use case_
 
