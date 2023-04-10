@@ -60,3 +60,13 @@ activity diagram for use case and abuse case
 elaboration architecture
 
 ***
+
+## Spring Acceptance Plan
+
+### Functionality Tested
+
+_list use case_
+
+After the completion of Sprint 1, the use case for inputting a list of on-hand materials will be implemented:
+
+--> list points to be tested that will show if we got the requirement right
