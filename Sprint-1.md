@@ -3,12 +3,14 @@
 
 
 ### Requirement Description
-Use Case: 
+**Use Case:** 
+
 Users will be able to input a list of materials via a user interface.
 
 ![Screenshot from 2023-04-05 13-30-59](https://user-images.githubusercontent.com/78004598/230172851-79b95c59-bbf6-4295-b5bf-bd08e2d1b122.png)
 
-Abuse Case:
+**Abuse Case:**
+
 An attacker will launch a SQL injection attack via a material input box and be able access private database information.
 
 **Nonfunctional**|**Associated Use Case**
