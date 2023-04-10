@@ -16,7 +16,7 @@ Explanation:
 3. Create a function associated with the "submit" button for organizing the material list into an object (JavaScript)
 4. Research and learn about ChatGPT including ideal prompt wording for outputting project ideas as well as ways to implement ChatGPT's API
 
-### Sprint 1 Requirements
+### Sprint Requirements
 **Use Case:** 
 
 Users will be able to input a list of materials via a user interface.
