@@ -47,6 +47,11 @@ Technical Risk 4| Required testing for iOS and Android versions of the applicati
 
 ## Sprint Elaboration
 
+TO DO:
+object diagram
 
+activity diagram for use case and abuse case
+
+elaboration architecture
 
 ***
