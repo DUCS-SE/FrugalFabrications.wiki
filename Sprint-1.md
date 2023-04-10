@@ -1,14 +1,16 @@
 # Sprint 1 
 ## Sprint Inception
 
-### Scrum Score
+### Intorduction
+**Scrum Score**
+
 Score: 21 
 
 Explanation: 
 - Risk Analysis: Low risk sprint but first step in developing the main functionality of the application
 - Minimal Viable Product: This sprint will provide the graphical interface used to input materials which will later be used to generate project ideas. 
 
-### Tasks Required
+**Tasks Required**
 1. Design a user interface for inputting a list of materials and the amount associated with each material (Figma)
 2. Implement the user interface (React Native)
 3. Create a function associated with the "submit" button for organizing the material list into an object (JavaScript)
