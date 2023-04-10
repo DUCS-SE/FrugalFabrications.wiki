@@ -1,12 +1,6 @@
 # Sprint 1 
 ## Sprint Inception
 
-### Technical Risks 
-
-**ID**|**Risk**|**Business Goals**
------|-----|-----
-Technical Risk 1| Low experience developing mobile applications | Medium
-Technical RIsk 4| Required testing for iOS and Android versions of the application | Low
 
 ### Requirement Description
 Users will be able to input a list of materials via a user interface.
@@ -32,6 +26,13 @@ Explanation:
 2. Implement the user interface (React Native)
 3. Create a function associated with the "submit" button for organizing the material list into an object (JavaScript)
 4. Research and learn about ChatGPT including ideal prompt wording for outputting project ideas as well as ways to implement ChatGPT's API
+
+### Technical Risks 
+
+**ID**|**Risk**|**Business Goals**
+-----|-----|-----
+Technical Risk 1| Low experience developing mobile applications | Medium
+Technical RIsk 4| Required testing for iOS and Android versions of the application | Low
 
 ## Sprint Elaboration
 
