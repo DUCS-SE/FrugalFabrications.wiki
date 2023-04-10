@@ -13,6 +13,8 @@ Users will be able to input a list of materials via a user interface.
 
 An attacker will launch a SQL injection attack via a material input box and be able access private database information.
 
+![Screenshot from 2023-04-10 13-24-18](https://user-images.githubusercontent.com/78004598/230967185-6ffc2ed1-e182-4386-894b-91c99a306178.png)
+
 **Nonfunctional**|**Associated Use Case**
 -----|-----
 The User interface will be responsive and easy to use for Frugal Fabrications users.| All associated with the user
