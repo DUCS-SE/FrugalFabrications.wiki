@@ -1,8 +1,20 @@
 # Sprint 1 
 ## Sprint Inception
 
+### Scrum Score
+Score: 21 
 
-### Requirement Description
+Explanation: 
+- Risk Analysis: Low risk sprint but first step in developing the main functionality of the application
+- Minimal Viable Product: This sprint will provide the graphical interface used to input materials which will later be used to generate project ideas. 
+
+### Tasks Required
+1. Design a user interface for inputting a list of materials and the amount associated with each material (Figma)
+2. Implement the user interface (React Native)
+3. Create a function associated with the "submit" button for organizing the material list into an object (JavaScript)
+4. Research and learn about ChatGPT including ideal prompt wording for outputting project ideas as well as ways to implement ChatGPT's API
+
+### Requirements
 **Use Case:** 
 
 Users will be able to input a list of materials via a user interface.
@@ -20,18 +32,9 @@ An attacker will launch a SQL injection attack via a material input box and be a
 The User interface will be responsive and easy to use for Frugal Fabrications users.| All associated with the user
 The App will be functional across IOS & Android| All associated with user
 
-### Scrum Score
-Score: 21 
+TO DO:
 
-Explanation: 
-- Risk Analysis: Low risk sprint but first step in developing the main functionality of the application
-- Minimal Viable Product: This sprint will provide the graphical interface used to input materials which will later be used to generate project ideas. 
-
-### Tasks Required
-1. Design a user interface for inputting a list of materials and the amount associated with each material (Figma)
-2. Implement the user interface (React Native)
-3. Create a function associated with the "submit" button for organizing the material list into an object (JavaScript)
-4. Research and learn about ChatGPT including ideal prompt wording for outputting project ideas as well as ways to implement ChatGPT's API
+technology plan, nominal object points calculation (after technology risks)
 
 ### Technical Risks 
 
