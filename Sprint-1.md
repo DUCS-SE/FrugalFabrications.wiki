@@ -49,6 +49,7 @@ Technical Risk 4| Required testing for iOS and Android versions of the applicati
 
 ![sprint1](https://user-images.githubusercontent.com/78034122/230964146-9dd4c9d5-9b33-464c-9086-06ae64fb8de0.png)
 
+***
 
 ## Sprint Elaboration
 
@@ -59,7 +60,6 @@ activity diagram for use case and abuse case
 
 elaboration architecture
 
-***
 
 ### Sprint Acceptance Plan
 
