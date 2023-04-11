@@ -63,8 +63,8 @@ List Components|1 @ 10|10|Local data store components
 
 ## Sprint Elaboration
 
-TO DO:
-object diagram
+### Sprint Object Diagram
+
 
 ### Sprint Activity Diagrams
 **Use Case Activity Diagram**
