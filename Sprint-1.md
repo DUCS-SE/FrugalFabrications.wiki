@@ -69,7 +69,9 @@ object diagram
 ### Sprint Activity Diagrams
 **Use Case Activity Diagram**
 
-![Screenshot from 2023-04-11 12-11-19](https://user-images.githubusercontent.com/78004598/231238710-64d6d5ec-0f5c-4e8b-98b0-c4f02a925707.png)
+![Screenshot from 2023-04-11 12-23-07](https://user-images.githubusercontent.com/78004598/231241455-54d52cb8-2a00-4f1a-bf83-d3dd856a3f1b.png)
+
+**Abuse Case Activity Diagram**
 
 
 elaboration architecture
