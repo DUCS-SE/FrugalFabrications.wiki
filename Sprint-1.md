@@ -36,7 +36,6 @@ The App will be functional across IOS & Android| All associated with user
 
 TO DO:
 
-technology plan, nominal object points calculation (after technology risks)
 
 ### Technical Risks 
 
@@ -45,7 +44,7 @@ technology plan, nominal object points calculation (after technology risks)
 Technical Risk 1| Low experience developing mobile applications | Medium
 Technical Risk 4| Required testing for iOS and Android versions of the application | Low
 
-###Nominal Object Points Calculation
+### Nominal Object Points Calculation
 
 Screen|Complexity|Object Points|Notes
 -----|-----|-----|-----
@@ -67,6 +66,7 @@ List Components|1 @ 10|10|Local data store components
 TO DO:
 object diagram
 
+### Sprint Activity Diagrams
 **Use Case Activity Diagram**
 
 ![Screenshot from 2023-04-11 12-11-19](https://user-images.githubusercontent.com/78004598/231238710-64d6d5ec-0f5c-4e8b-98b0-c4f02a925707.png)
