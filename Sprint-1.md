@@ -83,7 +83,7 @@ elaboration architecture
 
 _User can input a list of materials_
 
-After the completion of Sprint 1, the use case for inputting a list of on-hand materials will be implemented:
+After the completion of Sprint 1, the use case for inputting a list of on-hand materials will be implemented when the following elements are shown to be functional:
 
 * for each material a user has on hand they can input the material name and quantity they have
 * after the full list of materials is inputted the user can view the list and it is correct
