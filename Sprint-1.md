@@ -34,6 +34,8 @@ An attacker will launch a SQL injection attack via a material input box and be a
 The User interface will be responsive and easy to use for Frugal Fabrications users.| All associated with the user
 The App will be functional across IOS & Android| All associated with user
 
+###Technology Plan###
+
 | **Technology**           | **Experience Rating** 
 | ------------------------ |-----------------------
 | _Mobile App Technologies_ |         
