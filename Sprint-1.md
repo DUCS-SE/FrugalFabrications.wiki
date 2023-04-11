@@ -54,7 +54,7 @@ Connection to the database|Medium|2|Creating a connection between the app and th
 Screen Total|3|
 3 GL Components
 List Components|1 @ 10|10|Local data store components
-Total Object Points||13|
+**Total Object Points**||13|
 
 ### Sprint 1 Architecture
 
