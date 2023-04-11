@@ -85,6 +85,6 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 
 * for each material a user has on hand they can input the material name and quantity they have
 * after the full list of materials is inputted the user can view the list and it is correct
-* the materials UI is simple and easy for first time users
+* the materials UI is simple and easy for first time users to understand
 * each input box for the materials input UI is protected against SQL injection attacks
 * each input box for the materials input UI correctly sends the information to the database server
