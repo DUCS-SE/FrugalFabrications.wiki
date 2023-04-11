@@ -45,6 +45,17 @@ technology plan, nominal object points calculation (after technology risks)
 Technical Risk 1| Low experience developing mobile applications | Medium
 Technical Risk 4| Required testing for iOS and Android versions of the application | Low
 
+###Nominal Object Points Calculation
+
+Screen|Complexity|Object Points|Notes
+-----|-----|-----|-----
+UI for the material input|Simple|1|How the app will look when user's input a list of materials
+Connection to the database|Medium|2|Creating a connection between the app and the database so we can see the materials the users inputted
+Screen Total||3|
+3 GL Components|||
+List Components|1 @ 10|10|Local data store components
+Total Object Points||13|
+
 ### Sprint 1 Architecture
 
 ![sprint1](https://user-images.githubusercontent.com/78034122/230964146-9dd4c9d5-9b33-464c-9086-06ae64fb8de0.png)
