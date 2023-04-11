@@ -51,7 +51,7 @@ Screen|Complexity|Object Points|Notes
 -----|-----|-----|-----
 UI for the material input|Simple|1|How the app will look when user's input a list of materials
 Connection to the database|Medium|2|Creating a connection between the app and the database so we can see the materials the users inputted
-__Screen Total__||3|
+_Screen Total_||3|
 **3 GL Components**
 List Components|1 @ 10|10|Local data store components
 **Total Object Points**||13|
