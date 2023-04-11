@@ -69,6 +69,5 @@ _User will input a list of materials_
 
 After the completion of Sprint 1, the use case for inputting a list of on-hand materials will be implemented:
 
---> list points to be tested that will show if we got the requirement right
 * for each material a user has on hand they can input the material name and quantity they have
 * after the full list of materials is inputted the user can view their list
