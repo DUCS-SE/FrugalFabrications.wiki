@@ -65,9 +65,12 @@ elaboration architecture
 
 **Functionality Tested**
 
-_User will input a list of materials_
+_User can input a list of materials_
 
 After the completion of Sprint 1, the use case for inputting a list of on-hand materials will be implemented:
 
 * for each material a user has on hand they can input the material name and quantity they have
-* after the full list of materials is inputted the user can view their list
+* after the full list of materials is inputted the user can view the list and it is correct
+* the materials UI is simple and easy for first time users
+* each input box for the materials input UI is protected against SQL injection attacks
+* each input box for the materials input UI correctly sends the information to the database server
