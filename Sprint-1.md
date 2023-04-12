@@ -90,7 +90,7 @@ List Components|1 @ 10|10|Local data store components
 
 **Abuse Case Activity Diagram**
 
-<img width="519" alt="Screenshot 2023-04-12 at 12 45 04 PM" src="https://user-images.githubusercontent.com/76448966/231540761-c38f878f-2a6e-4ce9-8e25-c69698b32d26.png">
+<img width="368" alt="Screenshot 2023-04-12 at 12 56 09 PM" src="https://user-images.githubusercontent.com/76448966/231543292-21a1b40b-821c-43a6-9841-0dfd33058571.png">
 
 ### How to prevent from injection
 
