@@ -46,7 +46,7 @@ The App will be functional across IOS & Android| All associated with user
 | _Database Development_ |
 | `SQL` | Small Scale
 
-### Technical Risks 
+### Technology Risks 
 
 **ID**|**Risk**|**Business Goals**
 -----|-----|-----
