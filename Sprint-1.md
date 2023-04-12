@@ -90,6 +90,7 @@ List Components|1 @ 10|10|Local data store components
 
 **Abuse Case Activity Diagram**
 
+<img width="519" alt="Screenshot 2023-04-12 at 12 45 04 PM" src="https://user-images.githubusercontent.com/76448966/231540761-c38f878f-2a6e-4ce9-8e25-c69698b32d26.png">
 
 elaboration architecture
 
