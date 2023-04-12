@@ -53,6 +53,11 @@ The App will be functional across IOS & Android| All associated with user
 Technical Risk 1| Low experience developing mobile applications | Medium
 Technical Risk 4| Required testing for iOS and Android versions of the application | Low
 
+**Technology Tutorial**
+This tutorial will help the team secure the UI being created against SQL injection attacks. The team has low-medium experience with mobile applications and react native so it is important to learn information regarding security with these technologies. The tutorial describes common SQL injection scripts and how to use placeholders and input validation within input boxes in order to protect against these attacks. 
+
+link: [How to Prevent SQL Injection Attacks in Node.js](https://www.youtube.com/watch?v=vYFZDRraMnw) 
+
 ### Nominal Object Points Calculation
 
 Screen|Complexity|Object Points|Notes
