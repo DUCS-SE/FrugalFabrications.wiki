@@ -116,3 +116,5 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 ***
 
 ## Sprint Construction
+
+### Sequence Diagram
