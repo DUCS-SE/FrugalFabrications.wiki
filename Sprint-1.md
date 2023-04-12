@@ -112,3 +112,7 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 * the materials UI is simple and easy for first time users to understand
 * each input box for the materials input UI is protected against SQL injection attacks
 * each input box for the materials input UI correctly sends the information to the database server
+
+***
+
+## Sprint Construction
