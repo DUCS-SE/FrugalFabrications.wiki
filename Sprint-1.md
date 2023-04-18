@@ -118,5 +118,16 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 
 ### Design Pattern: Builder
 
+A project object will be built throughout the process of a user completing a project. The Builder design pattern allows the object to be modified/updated after each step until the project object is completed. At completion, the object will be ready to be added to the database and a post can be made using the information from the project object. 
+
+An outline of how a project object will be built:
+1. User material list added to object
+2. Generate project ideas based on material list
+3. User selects project they will complete
+4. Generate instructions for the selected project
+5. User completes project and uploads a picture to be saved in the object
+6. The object is now complete and the user can post their project with the information available in the object
+
 ![Screenshot from 2023-04-18 12-37-20](https://user-images.githubusercontent.com/78004598/232859167-0952998f-9b26-4d99-b76d-c8e751bd3af7.png)
+
 
