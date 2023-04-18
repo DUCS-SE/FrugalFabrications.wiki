@@ -115,3 +115,8 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 ### Sequence Diagram
 
 <img width="761" alt="Screenshot 2023-04-18 at 12 12 53 PM" src="https://user-images.githubusercontent.com/76448966/232853681-8cd65e86-c502-40e4-9ed5-e40f145a36f4.png">
+
+### Design Pattern
+
+![Screenshot from 2023-04-18 12-37-20](https://user-images.githubusercontent.com/78004598/232859167-0952998f-9b26-4d99-b76d-c8e751bd3af7.png)
+
