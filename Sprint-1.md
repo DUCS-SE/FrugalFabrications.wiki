@@ -94,7 +94,6 @@ List Components|1 @ 10|10|Local data store components
 
 elaboration architecture
 
-
 ### Sprint Acceptance Plan
 
 **Functionality Tested**
@@ -114,3 +113,5 @@ After the completion of Sprint 1, the use case for inputting a list of on-hand m
 ## Sprint Construction
 
 ### Sequence Diagram
+
+<img width="761" alt="Screenshot 2023-04-18 at 12 12 53 PM" src="https://user-images.githubusercontent.com/76448966/232853681-8cd65e86-c502-40e4-9ed5-e40f145a36f4.png">
