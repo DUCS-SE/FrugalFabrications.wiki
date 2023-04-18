@@ -92,10 +92,6 @@ List Components|1 @ 10|10|Local data store components
 
 <img width="368" alt="Screenshot 2023-04-12 at 12 56 09 PM" src="https://user-images.githubusercontent.com/76448966/231543292-21a1b40b-821c-43a6-9841-0dfd33058571.png">
 
-### How to prevent from injection
-
-https://www.youtube.com/watch?v=vYFZDRraMnw&ab_channel=PlanetScale
-
 elaboration architecture
 
 
