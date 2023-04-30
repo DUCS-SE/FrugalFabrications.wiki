@@ -132,3 +132,9 @@ An outline of how a project object will be built:
 
 ### User Interface Design
 
+### Data Design
+
+### Component and Deployment Design (Decomposition)
+
+![Screenshot from 2023-04-30 18-39-55](https://user-images.githubusercontent.com/78004598/235381432-136d288c-669d-42d7-9b0e-492112a92ade.png)
+
