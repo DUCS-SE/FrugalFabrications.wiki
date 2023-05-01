@@ -128,7 +128,8 @@ An outline of how a project object will be built:
 5. User completes project and uploads a picture to be saved in the object
 6. The object is now complete and the user can post their project with the information available in the object
 
-![Screenshot from 2023-04-18 12-37-20](https://user-images.githubusercontent.com/78004598/232859167-0952998f-9b26-4d99-b76d-c8e751bd3af7.png)
+![Screenshot 2023-04-30 190757](https://user-images.githubusercontent.com/78034122/235382912-32cbebaa-e05f-4b34-aec4-043f3a942f1f.png)
+
 
 ### User Interface Design
 
