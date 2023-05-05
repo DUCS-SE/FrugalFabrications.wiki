@@ -135,6 +135,7 @@ An outline of how a project object will be built:
 ![Screenshot from 2023-05-05 09-31-46](https://user-images.githubusercontent.com/78004598/236487435-e7591af8-19d6-43c2-aadb-1aebee14759c.png)
 
 ### Data Design
+![Screenshot from 2023-05-05 09-43-59](https://user-images.githubusercontent.com/78004598/236490526-dcbc2f81-1bf2-4505-a996-adc0a342f435.png)
 
 ### Component and Deployment Design (Decomposition)
 
